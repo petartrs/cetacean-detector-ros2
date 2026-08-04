@@ -1,0 +1,10 @@
+# Python dependencies for the vendored inference core (adaptive_sahi.py).
+# Install into the Python environment your ROS 2 Humble uses.
+# PyTorch: install the build matching your CUDA/Jetson (see pytorch.org); on
+# Jetson use the NVIDIA-provided torch wheels.
+
+ultralytics>=8.4
+sahi>=0.11
+opencv-python>=4.8
+numpy>=1.24
+# torch / torchvision — install separately to match your platform (CUDA/Jetson).

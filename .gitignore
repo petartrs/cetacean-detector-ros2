@@ -1,0 +1,15 @@
+# ROS 2 build artefacts
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# NOTE: models/E0_s.pt IS committed on purpose (the deployed weight, ~19 MB).
