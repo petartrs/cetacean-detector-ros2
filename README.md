@@ -7,7 +7,7 @@ detector on live or replayed imagery, for the HORIZON Europe project **AEROSUB**
 This repo is the **deployment artifact**. It vendors the exact inference core
 that was validated offline (`cetacean_detector/adaptive_sahi.py`), so it needs
 nothing from the research repo. For training, evaluation and the paper, see the
-companion **cetacean-dev** repository.
+companion [**cetacean-dev**](https://github.com/petartrs/cetacean-dev) repository.
 
 ---
 
@@ -118,3 +118,10 @@ to TensorRT (`yolo export model=models/E0_s.pt format=engine`) and set
 `model_path` to the resulting `.engine`. Keep `imgsz: 1024` to match training.
 
 See `AGENTS.md` for machine-facing onboarding.
+
+---
+
+## License
+
+MIT — see [`LICENSE`](LICENSE). © 2026 SurveyLabs Ltd. (AEROSUB, HORIZON Europe
+GA 101189723).
